@@ -1,0 +1,5 @@
+{
+  "name": "HumanTextify",
+  "description": "A web application that rewrites AI-generated text into natural, human-like writing to bypass AI detectors, using the Gemini API for advanced text transformation.",
+  "requestFramePermissions": []
+}
